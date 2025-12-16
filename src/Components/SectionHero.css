@@ -1,0 +1,118 @@
+/* --- HERO SECTION MODIFICADO PARA IMAGEN (MUSEE STYLE) --- */
+.hero-section {
+    min-height: 85vh; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 10%;
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+}
+
+.hero-content {
+    max-width: 55%; 
+}
+
+.greeting {
+    font-size: 1.5rem;
+    font-weight: 400; /* Más ligero */
+    color: var(--color-neutral);
+    margin-bottom: 0.5rem;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin: 0;
+    color: var(--color-text-dark); 
+    line-height: 1.1;
+}
+
+.hero-content h2 {
+    font-size: 2rem;
+    color: var(--color-primary); /* Negro/Gris Carbón como acento sutil */
+    font-weight: 300;
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.bio-summary {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: var(--color-primary); 
+    margin-bottom: 2.5rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* Estilos de los botones (Unificado con variables Musee) */
+.btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 0; /* Estilo cuadrado, más minimalista */
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary); /* Botón principal oscuro */
+    color: var(--color-text-light);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-neutral);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-background);
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+/* --- Estilos de la Imagen (Si la agregas) --- */
+.hero-image-container {
+    max-width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra más suave */
+    border: 3px solid var(--color-accent); 
+}
+
+/* --- Media Query: Mobile (RESPONSIVO) --- */
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column; 
+        text-align: center;
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    .hero-content, .hero-image-container {
+        max-width: 100%; 
+    }
+
+    .hero-image-container {
+        order: -1; 
+        margin-bottom: 2rem;
+    }
+}

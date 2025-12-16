@@ -1,0 +1,44 @@
+.footer {
+    background-color: #f1f1f1; /* Gris muy claro, sutil */
+    color: var(--color-primary);
+    padding: 2rem 10%;
+    text-align: center;
+    border-top: 1px solid var(--color-neutral); /* Separación sutil */
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 300; /* Texto ligero */
+}
+
+.social-links a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: 1rem;
+    margin-left: 20px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--color-accent); /* Acento sutil al pasar el mouse */
+}
+
+/* --- Media Query para Escritorio (RESPONSIVO) --- */
+@media (min-width: 768px) {
+    .footer-content {
+        flex-direction: row; 
+    }
+
+    .social-links a {
+        margin-left: 30px;
+    }
+}

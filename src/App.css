@@ -1,0 +1,59 @@
+@import "tailwindcss";/* ===================================================
+   1. VARIABLES CSS (PALETA MUSEE: Terracota y Crema)
+=================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap'); 
+
+:root {
+    /* Paleta Musee */
+    --color-primary: #8a3324;     /* Terracota Oscuro (Texto, Énfasis, Botones principales) */
+    --color-accent: #b35248;      /* Terracota Claro (Hover y Detalles) */
+    --color-background: #f7f3e8;  /* Crema muy suave (Fondo de las secciones) */
+    --color-text-dark: #2a2a2a;   /* Casi negro para títulos principales */
+    --color-text-light: #ffffff;
+    --color-neutral: #d8c7b8;     /* Líneas y bordes (Marrón muy claro) */
+    
+    --font-stack: 'Roboto', 'Arial', sans-serif;
+}
+
+/* ===================================================
+   2. RESET BÁSICO Y ESTILOS GLOBALES
+=================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--font-stack); 
+    line-height: 1.6;
+    background-color: var(--color-background); 
+    color: var(--color-text-dark);
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    margin-bottom: 0.5em;
+    font-weight: 700;
+    color: var(--color-text-dark);
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main { flex-grow: 1; }
+
+/* --- Adaptación Responsiva Global --- */
+section {
+    padding: 3rem 5%; 
+    overflow-x: hidden;
+}
+
+@media (min-width: 1024px) {
+    section {
+        padding: 4rem 10%; 
+    }
+}

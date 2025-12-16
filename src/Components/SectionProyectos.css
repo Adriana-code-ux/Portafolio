@@ -1,0 +1,29 @@
+.proyectos-section {
+    padding: 4rem 10%; 
+    text-align: center;
+    background-color: var(--color-background); 
+    border-top: 1px solid var(--color-neutral);
+    border-bottom: 1px solid var(--color-neutral);
+}
+
+.proyectos-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--color-text-dark);
+}
+
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; 
+}
+
+/* Adaptación para dispositivos pequeños */
+@media (max-width: 600px) {
+    .proyectos-section {
+        padding: 3rem 5%;
+    }
+    .proyectos-grid {
+        grid-template-columns: 1fr; 
+    }
+}

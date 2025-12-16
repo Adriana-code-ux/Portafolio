@@ -1,0 +1,95 @@
+.skills-section {
+    padding: 4rem 10%;
+    text-align: center;
+    background-color: var(--color-background); /* Fondo Musee claro */
+}
+
+.skills-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--color-text-dark);
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap; 
+    margin-bottom: 3rem;
+}
+
+.skills-group {
+    background-color: var(--color-text-light); /* Fondo blanco puro */
+    padding: 2rem;
+    border-radius: 0; /* Estilo cuadrado minimalista */
+    border: 1px solid var(--color-neutral); /* Borde sutil */
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05); /* Sombra muy suave */
+    flex: 1;
+    min-width: 280px; 
+    text-align: left;
+}
+
+.skills-group h3 {
+    color: var(--color-primary); /* Color oscuro para el título */
+    border-bottom: 1px solid var(--color-neutral); /* Línea divisoria sutil */
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.skills-group ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-group li {
+    background-color: transparent; /* Quitamos el fondo a los ítems */
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed #eee; /* Separador de línea punteada */
+    color: var(--color-primary);
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.skills-group li:hover {
+    color: var(--color-accent); /* Acento sutil al pasar el mouse */
+}
+
+.education-info {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: var(--color-text-light);
+    border-radius: 0;
+    border: 1px solid var(--color-neutral);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.education-info h3 {
+    color: var(--color-text-dark);
+    margin-top: 0;
+    border-bottom: 1px solid var(--color-neutral);
+    padding-bottom: 0.5rem;
+}
+
+.education-info p {
+    margin: 0.8rem 0;
+    color: var(--color-primary);
+    font-weight: 300; /* Texto más ligero */
+}
+
+/* --- Media Query: Mobile (RESPONSIVO) --- */
+@media (max-width: 600px) {
+    .skills-section {
+        padding: 3rem 5%;
+    }
+    .skills-container {
+        flex-direction: column; /* Apila los grupos en móvil */
+        gap: 20px;
+    }
+    .skills-group {
+        min-width: 100%;
+    }
+}

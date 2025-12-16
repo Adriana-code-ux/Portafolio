@@ -1,0 +1,24 @@
+/* --- Estilo completo para SectionContacto.css con la paleta cálida --- */
+.contact-section {
+    padding: 4rem 10%;
+    text-align: center;
+    background-color: var(--color-background); /* Crema */
+    color: var(--color-primary); /* Terracota */
+}
+/* ... otros estilos de h2, intro, grid ... */
+
+/* Estilo para el botón dentro de cada item */
+.btn-contact {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background-color: var(--color-primary); /* TERRRACOTA OSCURO */
+    color: var(--color-text-light);
+    text-decoration: none;
+    border-radius: 0;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-contact:hover {
+    background-color: var(--color-accent); /* TERRRACOTA CLARO */
+}
